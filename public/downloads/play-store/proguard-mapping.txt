@@ -1,0 +1,9 @@
+# compiler: R8
+# compiler_version: 8.7.18
+# min_api: 24
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: kinetix-1.0.3-b4
+com.kinetix.calisthenics.MainActivity -> com.kinetix.calisthenics.MainActivity:
+    1:1:void <init>() -> <init>
+    2:18:void onCreate(android.os.Bundle) -> onCreate

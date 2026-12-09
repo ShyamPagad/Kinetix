@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kinetix.calisthenics",
+      "sha256_cert_fingerprints": [
+        "E3:14:34:9B:CD:B8:1B:CC:9A:47:9C:FA:3D:07:DE:61:B0:36:DB:C5:AF:05:84:B9:DD:78:6E:E7:74:97:3F:AA"
+      ]
+    }
+  }
+]

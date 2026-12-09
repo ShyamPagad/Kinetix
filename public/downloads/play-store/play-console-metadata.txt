@@ -1,0 +1,65 @@
+========================================================================
+GOOGLE PLAY CONSOLE SUBMISSION METADATA — KINETIX CALISTHENICS
+========================================================================
+
+1. APP IDENTITY & RELEASE
+-------------------------
+App Name:                Kinetix Calisthenics
+Package ID:              com.kinetix.calisthenics
+Version Name:            1.0.3
+Version Code:            4
+Min SDK:                 Android 24 (Android 7.0 Nougat — Play Automatic Protection Compliant)
+Target SDK:              Android 36 (Android 16 — Google Play Compliant)
+Category:                Health & Fitness
+Pricing:                 Free (No Ads, No In-App Purchases)
+Default Language:        English (United States) - en-US
+
+2. SHORT DESCRIPTION (76 / 80 characters)
+-----------------------------------------
+Progressive calisthenics workouts, 52 guided exercises & skill ladders.
+
+3. FULL DESCRIPTION
+-------------------
+Master bodyweight strength from your first clean push-up to strict muscle-ups, handstands, front levers, and pistol squats with Kinetix Calisthenics.
+
+Built for athletes who train anywhere—on rings, pull-up bars, parallettes, or just the floor—Kinetix combines structured progression ladders with clear step-by-step execution cues and an interactive workout player.
+
+KEY FEATURES
+• 52 Calisthenics Exercises with Step-by-Step Instructions: Every movement includes numbered setup-to-finish instructions, biomechanical form cues, regression/progression paths, and equipment tags.
+• Progressive Skill Ladders: Advance systematically across Vertical Pull, Horizontal Push, Core Compression, Squat & Hinge, and Gymnastic Rings mastery trees.
+• Adaptive Live Workout Player: Built-in rep/hold logging, automatic rest timers, RPE feedback, and inline step-by-step form guides during every set.
+• Structured Training Programs: Follow beginner, intermediate, or skill-focused weekly splits tailored to your available equipment.
+• 100% Offline & Private: Works completely offline with zero account required. All workout logs and personal records stay privately on your device with JSON backup/export.
+
+4. RELEASE NOTES (v1.0.3 / Build 4)
+---------------------------------------------------------
+<en-US>
+• Initial release of Kinetix Calisthenics (v1.0.3).
+• 52 calisthenics exercises with step-by-step instructions and biomechanical form cues.
+• Progressive skill ladders for pull, push, core, legs, and gymnastic rings.
+• Live workout player with rep/hold tracking, rest timers, and inline exercise guides.
+• Works 100% offline with private on-device storage and JSON backup/export.
+• Built for Android 7.0+ (API 24) targeting Android 16 (API 36).
+</en-US>
+
+5. DATA SAFETY & APP CONTENT DECLARATIONS
+-----------------------------------------
+• Privacy Policy URL:    https://ais-pre-pyc6y2dvbhst3dfjjf2xbg-425076948491.asia-southeast1.run.app/privacy-policy
+                         (publish/share this app publicly, or host legal-and-web/privacy-policy.html on GitHub Pages / Netlify)
+• Collects or shares user data?   No (all training logs stored locally on device)
+• Requires user login/account?    No (All functionality accessible without sign-in)
+• Contains Ads?                   No
+• Target Audience:                13+ / General Audience
+• Health Apps Declaration:        Activity and fitness (offline workout & exercise tracker; no medical advice/diagnosis)
+• Government / Financial / News:  No
+
+6. PLAY APP SIGNING & UPLOAD KEY CERTIFICATE
+--------------------------------------------
+Upload Key Alias:        kinetix-upload
+Keystore Format:         PKCS#12 (kinetix-upload-keystore.p12)
+Keystore Password:       kinetix-play-upload
+SHA-256 Fingerprint:     E3:14:34:9B:CD:B8:1B:CC:9A:47:9C:FA:3D:07:DE:61:B0:36:DB:C5:AF:05:84:B9:DD:78:6E:E7:74:97:3F:AA
+SHA-1 Fingerprint:       BF:83:13:EE:4C:75:28:34:77:5C:C4:5A:90:07:62:3B:8A:01:EF:DE
+
+IMPORTANT: Store kinetix-upload-keystore.p12 safely offline! Google Play App Signing
+uses this upload key to verify all future app updates for com.kinetix.calisthenics.
